@@ -1,0 +1,16 @@
+cat > .gitignore << 'EOF'
+# Python / Notebooks
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+*.joblib
+
+# Node
+node_modules/
+
+# Données volumineuses (garde-les en local ou via LFS)
+*.csv
+data/
+.DS_Store
+EOF
